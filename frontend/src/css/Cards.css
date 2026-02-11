@@ -1,0 +1,45 @@
+.score-cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.score-card {
+  background: white;
+  padding: 18px;
+  border-radius: 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+}
+
+.score-card p {
+  color: #64748b;
+  font-size: 14px;
+}
+
+.score-card h3 {
+  font-size: 22px;
+  margin-top: 6px;
+}
+
+/* Circular progress */
+.circle {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+}
+
+.circle span {
+  width: 56px;
+  height: 56px;
+  background: white;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-weight: 600;
+}

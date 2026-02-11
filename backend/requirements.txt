@@ -1,0 +1,21 @@
+fastapi
+uvicorn
+sqlalchemy
+asyncpg
+alembic
+python-dotenv
+passlib[bcrypt]
+python-jose[cryptography]
+pydantic
+pdfplumber
+python-docx
+docx2txt
+textract
+scikit-learn
+spacy
+keybert
+jinja2
+pytest
+httpx
+
+# Optional (locally when using WeasyPrint or pdfkit for fancy reports): weasyprint, pdfkit, wkhtmltopdf (not required for core API).
